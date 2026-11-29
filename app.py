@@ -73,7 +73,7 @@ if provider == "gemini":
     api_key = st.sidebar.text_input(
         "Gemini API key",
         type="password",
-        value=os.environ.get("GEMINI_API_KEY", "AQ.Ab8RN6IqPMqS2nNfk_fWXJGYL6FzrMR8I6k_NZW-nPzU3k4Rsg")
+        value=os.environ.get("GEMINI_API_KEY")
     )
 
 
